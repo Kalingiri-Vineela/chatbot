@@ -1,0 +1,61 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Chat Card */
+.card {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* Header */
+.card-header {
+    background: linear-gradient(to right, #ff512f, #dd2476);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Chat box */
+.chat-box {
+    height: 320px;
+    overflow-y: auto;
+    background: linear-gradient(to bottom, #fdfbfb, #ebedee);
+    padding: 10px;
+}
+
+/* User Message */
+.user-message {
+    background: linear-gradient(to right, #36d1dc, #5b86e5);
+    color: white;
+    padding: 10px;
+    border-radius: 15px 15px 0 15px;
+    margin: 8px 0;
+    text-align: right;
+    font-weight: 500;
+}
+
+/* Bot Message */
+.bot-message {
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    color: #333;
+    padding: 10px;
+    border-radius: 15px 15px 15px 0;
+    margin: 8px 0;
+    font-weight: 500;
+}
+
+/* Input Area */
+.card-footer {
+    background-color: #f8f9fa;
+}
+
+/* Button */
+.btn-primary {
+    background: linear-gradient(to right, #11998e, #38ef7d);
+    border: none;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
